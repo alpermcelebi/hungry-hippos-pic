@@ -1,0 +1,7 @@
+# MPLAB X build artifacts
+build/
+dist/
+debug/
+
+# IDE private config
+nbproject/private/
